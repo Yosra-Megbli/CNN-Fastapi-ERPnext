@@ -3,6 +3,8 @@
 > Intelligent document classification system based on CNN + OCR/NLP, with native ERPNext integration.
 
 ---
+Demo video – System presentation showing classification, metadata extraction, and API endpoints in action
+🔗 Watch Demo Video: https://drive.google.com/file/d/1-Bxqbyuef2CG07BPmx3BGUEap3c-UZyn/view?usp=drivesdk
 
 ## Table of Contents
 
